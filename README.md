@@ -15,6 +15,16 @@
 
 ## 📥 TẢI VỀ & CÀI ĐẶT NHANH (Trong 30 Giây)
 
+### Cài bằng Homebrew
+
+```bash
+brew install --cask kienmatu/tap/hypermac
+```
+
+Homebrew cài bản phát hành từ dự án gốc vào `/Applications`. Sau khi cài, chuyển đến Bước 3 để mở HyperMac. [Homebrew tap](https://github.com/kienmatu/homebrew-tap)
+
+---
+
 ### ⬇️ Bước 1: Tải bộ cài dựng sẵn
 Bấm vào nút bên dưới để tải về phiên bản mới nhất:
 
