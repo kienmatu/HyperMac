@@ -68,6 +68,12 @@ swift build -c release
 - Giữ `Package.swift` ở `swift-tools-version: 5.9` (Swift 5 language mode) để tránh lỗi concurrency nghiêm ngặt.
 - **Không tự tạo tag/release hay push bản phát hành** khi chưa được người dùng xác nhận rõ ràng. Cứ build local, test xong, chờ lệnh.
 
+### Worktree và PR
+
+- Khi có thiết kế mới hoặc khi bắt đầu triển khai thiết kế đã duyệt, tạo worktree mới trước khi sửa mã. Dùng công cụ worktree của môi trường nếu có. Khi dùng Git trực tiếp, dùng `.worktrees/` đã được bỏ qua trong Git và nhánh `codex/<tên-thay-đổi>`. Hai ngoại lệ là khi khởi tạo repo và khi người dùng yêu cầu làm trực tiếp trên `main` hoặc checkout hiện tại.
+- Đặt thiết kế và kế hoạch trong `docs/superpowers/specs/` và `docs/superpowers/plans/` khi cần. Sau khi triển khai, rebase lên nhánh nền mới nhất rồi kiểm thử lại. Hỏi người dùng trước khi xử lý xung đột ảnh hưởng đến hành vi, quyền, dữ liệu hoặc hợp đồng.
+- Khi đã mở worktree, commit, push và mở PR. Dùng PR nháp nếu còn việc. Trước khi bàn giao, đọc toàn bộ diff theo nhánh nền hiện tại và các phản hồi review, sửa lỗi trong phạm vi rồi chạy lại các kiểm tra liên quan. Khi gửi PR, tóm tắt thay đổi theo hành vi, phạm vi, quyết định có thể đảo ngược và các vấn đề còn lại.
+
 ## 5. Thay đổi v1.5.2 (2026-10-28)
 
 ### 5.1. AltTab hết delay ~0.5s
